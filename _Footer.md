@@ -1,1 +1,1 @@
-JEG SA MEG SELV!
+Jeg brukte min egen hjerne. 
